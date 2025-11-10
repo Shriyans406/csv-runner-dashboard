@@ -34,3 +34,31 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+# CSV Runner Dashboard (Next.js + shadcn/ui)
+
+## Project overview
+
+This is the CSV Runner Dashboard challenge — a Next.js (app router) app that lets users upload a CSV (`date, person, miles run`), validates input, computes metrics (average/min/max overall and per-person), and shows charts (overall and per-person).
+
+## Assumptions
+
+- CSV headers required: `date`, `person`, `miles run` (case-insensitive).
+- Dates: parseable by JS `Date` (ISO recommended). Stored/displayed as `YYYY-MM-DD`.
+- Miles: numeric, can be float.
+- No auth or DB required for this demo.
+
+## Prerequisites
+
+- Node 18+ (recommended)
+- npm
+- Git
+- No local DB required
+
+## Setup
+
+1. Clone repo:
+   ```bash
+   git clone <repo-url>
+   cd csv-runner-dashboard
+   ```
